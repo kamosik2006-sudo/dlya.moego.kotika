@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Для моего любименького ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div id="hearts"></div>
+<div id="sparkles"></div>
+
+<div class="container">
+
+<section class="page active" id="page1">
+
+<div class="card">
+
+<div class="emoji">
+🐱🐰💕
+</div>
+
+<h1>Привет, мой любименький ❤️</h1>
+
+<h2>Я твоя Бусинка 🥺</h2>
+
+<p>
+
+И этот сайт только для тебя,
+зяным ❤️
+
+</p>
+
+<p>
+
+Я люблю тебя больше всего на свете 💗
+
+</p>
+
+<button onclick="nextPage(2)">
+Начать 💕
+</button>
+
+</div>
+
+</section>
+
+<section class="page" id="page2">
+
+<div class="card">
+
+<h2>
+
+💕 Ты сильно ждёшь нашу встречу?
+
+</h2>
+
+<input
+type="range"
+min="0"
+max="100"
+value="0"
+id="love1"
+oninput="checkSlider(this,'warn1')">
+
+<p class="warning" id="warn1">
+
+🥺 Нинини...
+Тыкай на максимум ❤️
+
+</p>
+
+<button onclick="goNext(1,3)">
+Дальше 💕
+
+</button>
+
+</div>
+
+</section>
+
+<section class="page" id="page3">
+
+<div class="card">
+
+<h2>
+
+❤️ Ты сильно любишь меня?
+
+</h2>
+
+<input
+type="range"
+min="0"
+max="100"
+value="0"
+id="love2"
+oninput="checkSlider(this,'warn2')">
+
+<p class="warning" id="warn2">
+
+🥺 Только 100% ❤️
+
+</p>
+
+<button onclick="goNext(2,4)">
+Дальше 💕
+
+</button>
+
+</div>
+
+</section>
+
+<section class="page" id="page4">
+
+<div class="card">
+
+<h2>
+
+🥺 Как часто думаешь обо мне?
+
+</h2>
+
+<input
+type="range"
+min="0"
+max="100"
+value="0"
+id="love3"
+oninput="checkSlider(this,'warn3')">
+
+<p class="warning" id="warn3">
+
+❤️ Только максимум!
+
+</p>
+
+<button onclick="goNext(3,5)">
+Последний экран 💕
+
+</button>
+
+</div>
+
+</section>
+
+<section class="page" id="page5">
+
+<div class="card final">
+
+<h1>
+
+❤️ Я люблю тебя ❤️
+
+</h1>
+
+<h2>
+
+Через месяц
+встретимся,
+
+мой любименький
+ханойка 🥹💕
+
+</h2>
+
+<p>
+
+Ты — самый лучший.
+Спасибо, что ты есть.
+
+</p>
+
+<button onclick="loveExplosion()">
+
+💖 Обнимаю тебя 💖
+
+</button>
+
+</div>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
